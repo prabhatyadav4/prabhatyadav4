@@ -115,24 +115,11 @@ const prabhat = {
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=prabhatyadav4&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github&include_all_commits=true" />
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=prabhatyadav4&theme=tokyonight&hide_border=true" />
+[![GitArena Stats](https://gitarena.dev/api/badge/prabhatyadav4?timeframe=total&theme=light&color=purple)](https://gitarena.dev/u/prabhatyadav4)
 
-<img width="40%" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=prabhatyadav4&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+## 🎯 2027 Roadmap
 
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=prabhatyadav4&bg_color=1a1b27&color=628fdb&line=628fdb&point=ffffff&area=true&area_color=628fdb&hide_border=true&radius=8" width="95%"/>
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-## 🎯 2026 Roadmap
-
-- [ ] Complete Striver's A2Z DSA Sheet in C++
+- [ ] Do Competitive Programming in C++
 - [ ] Ship 3+ production-ready MERN projects
 - [ ] Get production-level with TypeScript & Next.js
 - [ ] Land an SDE internship or full-time role
